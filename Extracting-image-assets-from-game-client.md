@@ -10,5 +10,5 @@
 By default, .tga files do not have transparency. To get PNGs with transparency, follow these steps.
 1. Using Adobe Photoshop, open the .tga file.
 2. In Channels, Ctrl + Left click the Alpha Channel to copy it.
-3. In Layers, click the Create New Mast button.
+3. In Layers, click the Create New Mask button. Your copied alpha channel will be applied to the image as a mask, resulting in transparency.
 4. Save the resulting image as a .png file.
